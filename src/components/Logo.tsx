@@ -26,7 +26,7 @@ export function Logo({ size = 40, withText = false, className }: LogoProps) {
         </span>
       ) : (
         <img
-          src="/assets/monograma-tf.png"
+          src={`${import.meta.env.BASE_URL}assets/monograma-tf.png`}
           alt={withText ? '' : label}
           width={size}
           height={size}

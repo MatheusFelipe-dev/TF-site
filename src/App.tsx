@@ -19,11 +19,13 @@ import CancellationPage from './pages/member/CancellationPage';
 import ProfessionalDashboard from './pages/professional/ProfessionalDashboard';
 import AdminDashboard from './pages/admin/AdminDashboard';
 
+const routerBase = window.location.pathname.startsWith('/TF-site') ? '/TF-site' : '/';
+
 export default function App() {
   return (
     <AuthProvider>
       <QuizProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={routerBase}>
           <ScrollToTop />
           <Routes>
             {/* Container Mobile-Only (centralizado no desktop com fundo #0B0B0B) */}
